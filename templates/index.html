@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Rice Disease Detection</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Rice Disease Detection</h1>
+
+<p>Upload a rice leaf image.</p>
+
+<form action="/predict" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="image" required>
+
+<br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<br>
+
+<a href="/about">About Project</a>
+
+</div>
+
+</body>
+
+</html>

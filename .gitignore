@@ -1,0 +1,67 @@
+# Python
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+*.egg-info/
+
+*.log
+
+# Virtual Environment
+
+venv/
+
+env/
+
+.venv/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Dataset
+
+dataset/train/
+
+dataset/validation/
+
+dataset/test/
+
+# Model
+
+models/*.h5
+
+models/*.keras
+
+# Results
+
+results/*.png
+
+results/*.jpg
+
+results/*.jpeg
+
+results/*.pdf
+
+# Windows
+
+Thumbs.db
+
+Desktop.ini
+
+# Mac
+
+.DS_Store

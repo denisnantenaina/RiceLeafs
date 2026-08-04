@@ -1,0 +1,11 @@
+                  precision    recall  f1-score   support
+
+bacterial_blight       0.92      0.94      0.93       238
+           blast       0.91      0.89      0.90       216
+      brown_spot       0.93      0.93      0.93       240
+         healthy       0.99      0.89      0.94        98
+          tungro       0.95      1.00      0.98       197
+
+        accuracy                           0.93       989
+       macro avg       0.94      0.93      0.93       989
+    weighted avg       0.93      0.93      0.93       989
